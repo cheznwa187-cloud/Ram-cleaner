@@ -1,0 +1,8 @@
+{
+  "name": "A32 TURBO",
+  "description": "Local-only Android performance utility displaying live memory, storage, and battery metrics with direct shortcuts to system tuning settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

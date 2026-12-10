@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">A32 TURBO</string>
+    <string name="header_title">A32 TURBO</string>
+    <string name="header_subtitle">PERFORMANCE CONTROL  •  NON-ROOT</string>
+    <string name="header_tagline">Your phone. Tuned for smoother multitasking.</string>
+
+    <string name="section_device_profile">DEVICE PROFILE</string>
+    <string name="device_profile_value">Samsung Galaxy A32 4G  ·  4 GB RAM target</string>
+
+    <string name="section_live_status">LIVE DEVICE STATUS</string>
+    <string name="metric_available_memory">Available memory</string>
+    <string name="metric_available_storage">Available storage</string>
+    <string name="metric_battery">Battery</string>
+    <string name="status_reading">Reading…</string>
+    <string name="status_unavailable">Unavailable</string>
+    <string name="status_initial">Status updates when you open the app or tap refresh.</string>
+    <string name="status_updated_low_mem">Updated just now • Android reports low memory</string>
+    <string name="status_updated_normal_mem">Updated just now • Android does not report low memory</string>
+    <string name="status_error_partial">Some device statistics are unavailable on this Android version.</string>
+    <string name="status_settings_unavailable">%1$s is not available on this device.</string>
+    <string name="format_available_of">%1$s available of %2$s</string>
+    <string name="format_free_of">%1$s free of %2$s</string>
+
+    <string name="btn_refresh_status">REFRESH DEVICE STATUS</string>
+
+    <string name="section_advanced_performance">ADVANCED PERFORMANCE</string>
+    <string name="btn_developer_options">OPEN DEVELOPER OPTIONS</string>
+    <string name="desc_developer_options">For smoother transitions, find Window animation scale, Transition animation scale and Animator duration scale. Set each to 0.5x. These change animation timing, not actual CPU power.</string>
+
+    <string name="btn_battery_background">BATTERY &amp; BACKGROUND APP SETTINGS</string>
+    <string name="desc_battery_background">Review apps you rely on (messaging, music, navigation). Where Samsung offers an option, remove only those apps from sleeping/deep sleeping lists. Do not disable battery protection for every app.</string>
+
+    <string name="btn_app_battery_usage">APP BATTERY USAGE</string>
+    <string name="btn_storage_cache">STORAGE &amp; CACHE SETTINGS</string>
+    <string name="btn_app_settings">A32 TURBO APP SETTINGS</string>
+
+    <string name="label_developer_options">Developer options</string>
+    <string name="label_battery_optimization">Battery optimisation settings</string>
+    <string name="label_battery_settings">Battery settings</string>
+    <string name="label_storage_settings">Storage settings</string>
+    <string name="label_app_details">App details</string>
+
+    <string name="section_how_this_works">IMPORTANT — HOW THIS WORKS</string>
+    <string name="how_no_fake_title">No fake RAM cleaning</string>
+    <string name="how_no_fake_body">Android already reclaims cached memory when needed. Force-closing background apps often makes the phone slower because they must restart. A normal APK cannot pin other apps in RAM, change Samsung\'s LMK policy, or guarantee that apps never reload.</string>
+    <string name="how_a32_tip_title">A32-specific tip</string>
+    <string name="how_a32_tip_body">Keep some internal storage free, uninstall or disable apps you do not use, update apps, and avoid third-party RAM booster/cleaner apps. If an app reloads, check Samsung Device Care and its background usage settings.</string>
+
+    <string name="footer_text">A32 TURBO  v1.0  •  Local-only • No account • No data collection</string>
+    <string name="cd_refresh_icon">Refresh device status</string>
+    <string name="cd_device_profile_icon">Target device profile</string>
+    <string name="cd_live_status_icon">Live device metrics</string>
+    <string name="cd_open_settings_icon">Open system settings</string>
+    <string name="cd_info_icon">How this works information</string>
+    <string name="cd_boost_icon">Run RAM boost and system check</string>
+    <string name="cd_success_icon">Boost check complete</string>
+    <string name="cd_device_care_icon">Open Device Care or Settings</string>
+
+    <string name="boost_card_title">RAM BOOST &amp; TUNING CHECK</string>
+    <string name="boost_card_subtitle">Runs a 3-second memory check, trims app cache, and audits speed settings.</string>
+    <string name="btn_start_boost">START TURBO BOOST</string>
+    <string name="btn_cancel_boost">Cancel</string>
+    <string name="btn_boost_done">Done</string>
+    <string name="btn_boost_rerun">Run Again</string>
+
+    <string name="boost_step_1">1/3 • Sampling live RAM &amp; storage…</string>
+    <string name="boost_step_2">2/3 • Trimming app heap &amp; local cache…</string>
+    <string name="boost_step_3">3/3 • Auditing animation scales &amp; health…</string>
+
+    <string name="boost_success_title">TURBO CHECK COMPLETE</string>
+    <string name="boost_delta_reclaimed">+%1$s app cache/heap freed</string>
+    <string name="boost_memory_verified">%1$s available now</string>
+    <string name="boost_storage_healthy">%1$d%% storage free (Healthy)</string>
+    <string name="boost_storage_low">%1$d%% storage free (Aim for 15–20%%)</string>
+    <string name="boost_anim_tuned">Animations: %1$s (Tuned)</string>
+    <string name="boost_anim_default">Animations: %1$s (Set to 0.5x)</string>
+    <string name="boost_anim_unavailable">Animations: Check in Developer Options</string>
+
+    <string name="section_tuning_checklist">SMOOTHER PERFORMANCE CHECKLIST</string>
+    <string name="checklist_progress">%1$d / %2$d Applied</string>
+
+    <string name="tip_anim_title">Lower animation scales to 0.5x</string>
+    <string name="tip_anim_body">Use Open Developer Options in the app and set Window animation scale, Transition animation scale, and Animator duration scale to 0.5x (or Off) so opening and switching apps feels twice as fast.</string>
+    <string name="tip_anim_action">Developer Options</string>
+    <string name="tip_anim_badge">Scale: %1$s</string>
+
+    <string name="tip_storage_title">Keep at least 15–20% internal storage free</string>
+    <string name="tip_storage_body">Low free space slows down Android\'s flash storage and app caching—uninstall or disable unused apps rather than installing third-party RAM cleaners, which actually cause slower cold restarts.</string>
+    <string name="tip_storage_action">Storage Settings</string>
+    <string name="tip_storage_badge">%1$d%% free</string>
+
+    <string name="tip_ram_plus_title">Tune Samsung Device Care &amp; RAM Plus</string>
+    <string name="tip_ram_plus_body">In Settings → Device care → Memory, try setting RAM Plus lower (or turning it off if your One UI version allows it), as heavy virtual swap to storage can cause UI stutter on 4 GB devices.</string>
+    <string name="tip_ram_plus_action">Device Care / Settings</string>
+    <string name="label_device_care">Device Care</string>
+
+    <string name="tip_sleeping_title">Curate Sleeping &amp; Deep Sleeping apps</string>
+    <string name="tip_sleeping_body">Put apps you rarely need in the background into Deep sleeping apps, while removing essential daily apps (messaging, music, maps) from sleep lists so they stay warm in memory instead of reloading from scratch.</string>
+    <string name="tip_sleeping_action">Battery &amp; Background</string>
+
+    <string name="tip_trim_title">Trim background load</string>
+    <string name="tip_trim_body">Replace heavy social apps with their Lite or web versions, remove unnecessary home-screen widgets and live wallpapers, and turn off unused features like Edge Panels or Always On Display if you notice lag.</string>
+</resources>
